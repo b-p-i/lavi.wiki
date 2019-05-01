@@ -1,4 +1,4 @@
-# Contacts and Services
+### Contacts and Services
 
 When lavi originally launched back in December of 2016, a public discord was created which reached a max user count of 2,000+ active users. 
 
