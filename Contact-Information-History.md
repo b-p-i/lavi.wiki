@@ -16,4 +16,4 @@ After years of argumentation and hostile situations with Discord Staff and the p
 
 Currently, the lavi software is hosted on a public repository which is updated nearly weekly by its creator on the official organization account for the "B.P.I" - A software distribution and informational organization created for the public distribution and creation of software's, projects, and information.
 
-The lavi software alongside this repository contains a [Telegram Group](t.me/laviproject) for questions / communication. 
+The lavi software alongside this repository contains a [Telegram Group](t.me/lavisoftware) for questions / communication. 
